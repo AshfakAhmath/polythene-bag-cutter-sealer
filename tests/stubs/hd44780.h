@@ -1,0 +1,3 @@
+#ifndef BENCH_FAKE_HD44780_H
+#define BENCH_FAKE_HD44780_H
+#endif

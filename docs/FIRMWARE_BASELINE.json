@@ -1,0 +1,28 @@
+{
+  "release": "machine-final-2026-11-25",
+  "main_sketch": "firmware/crank_dashboard/crank_dashboard.ino",
+  "firmware_transport_ready": "R,2,14",
+  "lcd_prefix": "HELD",
+  "upper_hold_through_feed": true,
+  "upper_departure_ignore_ms": 1500,
+  "lower_departure_ignore_ms": 1000,
+  "firmware_file_sha256": {
+    "AlarmBuzzer.h": "cbed9159c95a903e19eab2e17b4456ec16159aab0220fc53755003159c91f9dc",
+    "CheckedSerial.h": "e27161eac1f6d4cf878bd56ef7e31feaf5169e6e6c870ff2ebddc86dc18008b4",
+    "crank_dashboard.ino": "1d0ae0d02788f699a647504c389f3118186c3003bdb50cf5aae6cfb1ee095545",
+    "LocalPanel.h": "9f07dae2f09229911020041ac1ec1e6744686191cc20bd5d861f7fa2eb895942",
+    "MachineCore.h": "8b40269d14c07093f7b72ad6ece80de804a6f70464b3f241298087dc8e1478c9",
+    "PanelSettings.h": "38dade7497f15cd2217716a9c6484275b538f8c024481df251f80e3139c31267",
+    "UpperSwitchMachine.h": "9f320ab8a98e7bb66df99d922780f551cae13e61cd827d3d5545af5bbb19c7a1"
+  },
+  "flash_bytes": 25614,
+  "sram_bytes": 1242,
+  "free_sram_bytes": 806,
+  "hex_sha256": "505817e0c41771dfe9a9aa78fc2275d23b551f3be3f840bb78ad44534bf071b6",
+  "binary_sha256": "7a3a466d8fbbbde50dee5195d5ac522d83e732334929d926461529036b1d1e17",
+  "validation": {
+    "production_checks": 129,
+    "dashboard_checks": 12,
+    "upload_helper_syntax_checked": true
+  }
+}
